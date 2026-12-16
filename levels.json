@@ -1,22 +1,22 @@
 {
  "schema": 1,
  "source": "gammaflip.py (tastytrade data, read-only)",
- "date": "2026-12-15",
- "timestamp_ct": "2026-12-15T08:22:35-06:00",
- "published_at_ct": "2026-12-15T08:22:40-06:00",
+ "date": "2026-12-16",
+ "timestamp_ct": "2026-12-16T08:16:46-06:00",
+ "published_at_ct": "2026-12-16T08:16:48-06:00",
  "contract": "/ESH7",
- "es_last": 7103.0,
- "basis": 118.42,
- "spx_spot": 6984.58,
+ "es_last": 6997.75,
+ "basis": 104.29,
+ "spx_spot": 6893.46,
  "spx_spot_is_prior_close": true,
  "levels": {
   "es": {
-   "gamma_flip": 7396.35,
-   "call_wall": 7118.42,
-   "put_wall": 7118.42
+   "gamma_flip": 7328.36,
+   "call_wall": 7104.29,
+   "put_wall": 7104.29
   },
   "spx": {
-   "gamma_flip": 7277.93,
+   "gamma_flip": 7224.07,
    "call_wall": 7000.0,
    "put_wall": 7000.0
   }
@@ -24,23 +24,23 @@
  "walls_same_strike": true,
  "secondary": {
   "contract": "/ESZ6",
-  "es_last": 7040.75,
-  "basis": 56.17,
+  "es_last": 6937.25,
+  "basis": 43.79,
   "levels": {
-   "gamma_flip": 7334.1,
-   "call_wall": 7056.17,
-   "put_wall": 7056.17
+   "gamma_flip": 7267.86,
+   "call_wall": 7043.79,
+   "put_wall": 7043.79
   }
  },
- "net_gex": -63447438853,
- "net_gex_text": "-$63.45B",
+ "net_gex": -68100353550,
+ "net_gex_text": "-$68.10B",
  "net_gex_sign": "negative",
  "es_vs_flip": "below",
  "sweep_widened": true,
  "sweep_flag": null,
  "coverage": {
-  "contracts": 16128,
-  "complete": 16128,
+  "contracts": 16362,
+  "complete": 16362,
   "missing_oi": 0,
   "missing_gamma": 0
  },
