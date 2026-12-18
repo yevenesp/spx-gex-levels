@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "source": "gammaflip.py (tastytrade data, read-only)",
+ "date": "2026-12-18",
+ "timestamp_ct": "2026-12-18T08:16:41-06:00",
+ "published_at_ct": "2026-12-18T08:16:42-06:00",
+ "contract": "/ESH7",
+ "es_last": 7247.25,
+ "basis": 50.65,
+ "spx_spot": 7196.6,
+ "spx_spot_is_prior_close": true,
+ "levels": {
+  "es": {
+   "gamma_flip": 7267.8,
+   "call_wall": 7050.65,
+   "put_wall": 7050.65
+  },
+  "spx": {
+   "gamma_flip": 7217.15,
+   "call_wall": 7000.0,
+   "put_wall": 7000.0
+  }
+ },
+ "walls_same_strike": true,
+ "secondary": {
+  "contract": "/ESZ6",
+  "es_last": 7183.0,
+  "basis": -13.6,
+  "levels": {
+   "gamma_flip": 7203.55,
+   "call_wall": 6986.4,
+   "put_wall": 6986.4
+  }
+ },
+ "net_gex": -9693883663,
+ "net_gex_text": "-$9.69B",
+ "net_gex_sign": "negative",
+ "es_vs_flip": "below",
+ "sweep_widened": false,
+ "sweep_flag": null,
+ "coverage": {
+  "contracts": 14764,
+  "complete": 14764,
+  "missing_oi": 0,
+  "missing_gamma": 0
+ },
+ "stale": false
+}
